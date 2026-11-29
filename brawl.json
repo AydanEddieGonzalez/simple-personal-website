@@ -1,0 +1,50 @@
+{
+  "updated": "2026-11-29T04:47:44.943640+00:00",
+  "name": "DuckyPower",
+  "trophies": 108875,
+  "highest_trophies": 108875,
+  "rank": 51,
+  "peak_rank": 17,
+  "battles": [
+    {
+      "mode": "gem grab",
+      "map": "gem fort",
+      "brawler": "kenji",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-11-28T07:54:22+00:00"
+    },
+    {
+      "mode": "heist",
+      "map": "hot potato",
+      "brawler": "nita",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-11-28T07:50:17+00:00"
+    },
+    {
+      "mode": "heist",
+      "map": "hot tubs",
+      "brawler": "brock",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-11-28T07:48:18+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "triple dribble",
+      "brawler": "berry",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-11-28T07:43:11+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "pinball dreams",
+      "brawler": "hank",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-11-28T07:40:29+00:00"
+    }
+  ]
+}
