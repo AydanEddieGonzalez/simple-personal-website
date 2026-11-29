@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 
 TAG = "YRCVUCCLQ"
 API = "https://bsproxy.royaleapi.dev/v1"
-KEY = os.environ["BRAWL_API_KEY"]
+KEY = "".join(os.environ["BRAWL_API_KEY"].split())  # strips any spaces or line breaks from pasting
 RECENT = 5  # how many battles to show
 
 
