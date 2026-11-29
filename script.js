@@ -41,6 +41,17 @@ function timeAgo(dateString) {
   return Math.floor(mins / 1440) + "d ago";
 }
 
+// puts the animated rank icon next to the rank name, e.g. "legendary i" -> images/ranks/legendary.webp
+function showRank(id, name) {
+  const el = document.getElementById(id);
+  if (!name) { el.textContent = "-"; return; }
+  const tier = name.split(" ")[0];
+  el.innerHTML = '<img class="rank-icon" alt=""><span></span>';
+  el.querySelector("img").src = "images/ranks/" + tier + ".webp";
+  el.querySelector("img").alt = tier + " rank icon";
+  el.querySelector("span").textContent = name;
+}
+
 const battleBox = document.getElementById("brawl-battles");
 
 if (battleBox) {
@@ -56,8 +67,8 @@ if (battleBox) {
         document.querySelectorAll(".brawl-rank").forEach((el) => el.remove());
         document.querySelector(".stats.four").style.gridTemplateColumns = "1fr 1fr";
       } else {
-        document.getElementById("brawl-rank").textContent = data.rank ?? "-";
-        document.getElementById("brawl-peak").textContent = data.peak_rank ?? "-";
+        showRank("brawl-rank", data.rank);
+        showRank("brawl-peak", data.peak_rank);
       }
 
       battleBox.innerHTML = "";

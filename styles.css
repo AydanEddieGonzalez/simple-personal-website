@@ -231,6 +231,9 @@ a.chip:hover { background: var(--green); }
 .panel.lift { background: var(--pale); }
 .panel.brawl { grid-column: 1 / -1; background: var(--blush); }
 .stats.four { grid-template-columns: repeat(4, 1fr); }
+.stat.brawl-rank b { display: flex; align-items: center; gap: 8px; }
+.stat.brawl-rank b span { font-size: 22px; font-weight: 700; color: var(--dark); }
+.stat.brawl-rank .rank-icon { width: 52px; height: 52px; flex: none; object-fit: contain; margin: -12px 0 -12px -6px; }
 .win { color: #2e7d32; font-weight: 600; }
 .loss { color: #b3412e; font-weight: 600; }
 .workout small em, .workout small i { font-style: normal; }
@@ -396,6 +399,10 @@ figcaption { font-size: 15px; color: var(--header); }
   .nav .nav-link { display: none; }
   .panel { padding: 24px; }
   .stats.four { grid-template-columns: 1fr 1fr; }
+  .stat.brawl-rank b { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .stat.brawl-rank b span { font-size: 15px; white-space: nowrap; }
+  .stat.brawl-rank .rank-icon { width: 44px; height: 44px; margin: -6px 0 0 -4px; }
+  .stat { min-width: 0; }
   .climb-photo { min-height: 0; aspect-ratio: 4 / 5; flex: none; }
   .steps, .flow { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }

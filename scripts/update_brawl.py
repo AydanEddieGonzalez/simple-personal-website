@@ -37,20 +37,6 @@ def words(s):
     return re.sub(r"(?<!^)(?=[A-Z])", " ", s or "").lower().strip()
 
 
-def pick_rank(player, peak):
-    # supercell doesn't document ranked fields, so grab anything top-level with "rank" in the name
-    for key, value in player.items():
-        k = key.lower()
-        if "rank" not in k:
-            continue
-        is_peak = any(w in k for w in ("highest", "best", "peak", "max"))
-        if is_peak == peak:
-            if isinstance(value, dict):
-                value = value.get("name") or value.get("rankName") or value.get("value")
-            return value
-    return None
-
-
 def find_me(battle):
     for team in battle.get("teams") or []:
         for p in team:
@@ -67,7 +53,6 @@ log = get(f"players/%23{TAG}/battlelog").get("items", [])
 
 # shows up in the action log, so we can see exactly what the api gives us
 print("player fields:", sorted(player.keys()))
-print("rank-like fields:", {k: v for k, v in player.items() if "rank" in k.lower()})
 
 battles = []
 for item in log[:RECENT]:
@@ -95,8 +80,8 @@ out = {
     "name": player.get("name"),
     "trophies": player.get("trophies"),
     "highest_trophies": player.get("highestTrophies"),
-    "rank": pick_rank(player, peak=False),
-    "peak_rank": pick_rank(player, peak=True),
+    "rank": (player.get("rankedRankName") or "").lower() or None,                 # e.g. "legendary i"
+    "peak_rank": (player.get("highestAllTimeRankedRankName") or "").lower() or None,  # all-time best
     "battles": battles,
 }
 

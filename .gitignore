@@ -1,3 +1,7 @@
 # original phone videos are too big for github, the site uses the converted .mp4 files
 *.mov
 *.MOV
+
+# original rank animations are huge, the site uses the small webp versions in images/ranks
+videos/brawl-stars-ranked-icons/
+videos/_*.png
