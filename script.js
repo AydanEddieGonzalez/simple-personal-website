@@ -32,3 +32,50 @@ if (recentBox) {
       recentBox.innerHTML = '<div class="workout"><div><b>stats load once the site is online</b><span>see the readme</span></div></div>';
     });
 }
+
+// fills the brawl stars card from brawl.json (a github action updates it every few hours)
+function timeAgo(dateString) {
+  const mins = Math.floor((Date.now() - new Date(dateString)) / 60000);
+  if (mins < 60) return Math.max(mins, 1) + "m ago";
+  if (mins < 1440) return Math.floor(mins / 60) + "h ago";
+  return Math.floor(mins / 1440) + "d ago";
+}
+
+const battleBox = document.getElementById("brawl-battles");
+
+if (battleBox) {
+  fetch("brawl.json")
+    .then((res) => res.json())
+    .then((data) => {
+      document.getElementById("brawl-trophies").textContent = data.trophies.toLocaleString();
+      document.getElementById("brawl-best").textContent = data.highest_trophies.toLocaleString();
+      document.getElementById("brawl-updated").textContent = "from brawl stars | updated " + timeAgo(data.updated);
+
+      // the api may not give ranked info, so hide those boxes if it's missing
+      if (data.rank == null && data.peak_rank == null) {
+        document.querySelectorAll(".brawl-rank").forEach((el) => el.remove());
+        document.querySelector(".stats.four").style.gridTemplateColumns = "1fr 1fr";
+      } else {
+        document.getElementById("brawl-rank").textContent = data.rank ?? "-";
+        document.getElementById("brawl-peak").textContent = data.peak_rank ?? "-";
+      }
+
+      battleBox.innerHTML = "";
+      data.battles.forEach((b) => {
+        const row = document.createElement("div");
+        row.className = "workout";
+        row.innerHTML = "<div><b></b><span></span></div><small><em></em><i></i></small>";
+        row.querySelector("b").textContent = b.mode;
+        row.querySelector("span").textContent = b.brawler + " | " + b.map;
+        const res = row.querySelector("em");
+        const change = b.trophy_change == null ? "" : " " + (b.trophy_change > 0 ? "+" : "") + b.trophy_change;
+        res.textContent = b.result + change;
+        res.className = b.result === "win" || b.trophy_change > 0 ? "win" : b.result === "loss" || b.trophy_change < 0 ? "loss" : "";
+        row.querySelector("i").textContent = " | " + timeAgo(b.time);
+        battleBox.appendChild(row);
+      });
+    })
+    .catch(() => {
+      battleBox.innerHTML = '<div class="workout"><div><b>stats load once the site is online</b><span>see the readme</span></div></div>';
+    });
+}

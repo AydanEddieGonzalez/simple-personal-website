@@ -229,6 +229,11 @@ a.chip:hover { background: var(--green); }
 .panel { border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 20px; }
 .panel.climb { background: var(--mint); }
 .panel.lift { background: var(--pale); }
+.panel.brawl { grid-column: 1 / -1; background: var(--blush); }
+.stats.four { grid-template-columns: repeat(4, 1fr); }
+.win { color: #2e7d32; font-weight: 600; }
+.loss { color: #b3412e; font-weight: 600; }
+.workout small em, .workout small i { font-style: normal; }
 .panel h3 { font-size: 34px; color: var(--dark); }
 .panel > p { font-size: 18px; line-height: 1.55; }
 .climb-photo { position: relative; flex: 1; min-height: 280px; border-radius: 16px; overflow: hidden; background: var(--green); }
@@ -390,6 +395,7 @@ figcaption { font-size: 15px; color: var(--header); }
   .site-header .container { flex-wrap: wrap; gap: 12px; }
   .nav .nav-link { display: none; }
   .panel { padding: 24px; }
+  .stats.four { grid-template-columns: 1fr 1fr; }
   .climb-photo { min-height: 0; aspect-ratio: 4 / 5; flex: none; }
   .steps, .flow { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
