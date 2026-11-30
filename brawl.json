@@ -1,50 +1,50 @@
 {
-  "updated": "2026-11-30T02:54:23.829138+00:00",
+  "updated": "2026-11-30T14:18:40.602976+00:00",
   "name": "DuckyPower",
-  "trophies": 108875,
-  "highest_trophies": 108875,
+  "trophies": 108985,
+  "highest_trophies": 108985,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
     {
       "mode": "brawl ball",
-      "map": "backyard bowl",
-      "brawler": "thunder frogs",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-11-30T00:57:21+00:00"
-    },
-    {
-      "mode": "gem grab",
-      "map": "gem fort",
+      "map": "spiraling out",
       "brawler": "kenji",
-      "result": "loss",
-      "trophy_change": null,
-      "time": "2026-11-28T07:54:22+00:00"
-    },
-    {
-      "mode": "heist",
-      "map": "hot potato",
-      "brawler": "nita",
       "result": "win",
-      "trophy_change": null,
-      "time": "2026-11-28T07:50:17+00:00"
-    },
-    {
-      "mode": "heist",
-      "map": "hot tubs",
-      "brawler": "brock",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-11-28T07:48:18+00:00"
+      "trophy_change": 11,
+      "time": "2026-11-30T09:48:45+00:00"
     },
     {
       "mode": "brawl ball",
-      "map": "triple dribble",
-      "brawler": "berry",
+      "map": "backyard bowl",
+      "brawler": "thunder frogs",
       "result": "loss",
-      "trophy_change": null,
-      "time": "2026-11-28T07:43:11+00:00"
+      "trophy_change": -1,
+      "time": "2026-11-30T03:19:04+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "backyard bowl",
+      "brawler": "thunder frogs",
+      "result": "win",
+      "trophy_change": 20,
+      "time": "2026-11-30T03:17:37+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "backyard bowl",
+      "brawler": "kenji",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-11-30T03:14:32+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "in the liminal",
+      "brawler": "thunder frogs",
+      "result": "win",
+      "trophy_change": 19,
+      "time": "2026-11-30T03:11:17+00:00"
     }
   ]
 }
