@@ -1,11 +1,19 @@
 {
-  "updated": "2026-11-29T04:59:07.836411+00:00",
+  "updated": "2026-11-30T02:54:23.829138+00:00",
   "name": "DuckyPower",
   "trophies": 108875,
   "highest_trophies": 108875,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "backyard bowl",
+      "brawler": "thunder frogs",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-11-30T00:57:21+00:00"
+    },
     {
       "mode": "gem grab",
       "map": "gem fort",
@@ -37,14 +45,6 @@
       "result": "loss",
       "trophy_change": null,
       "time": "2026-11-28T07:43:11+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "pinball dreams",
-      "brawler": "hank",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-11-28T07:40:29+00:00"
     }
   ]
 }
