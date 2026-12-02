@@ -1,50 +1,50 @@
 {
-  "updated": "2026-11-30T14:18:40.602976+00:00",
+  "updated": "2026-12-02T03:24:38.995350+00:00",
   "name": "DuckyPower",
-  "trophies": 108985,
-  "highest_trophies": 108985,
+  "trophies": 109023,
+  "highest_trophies": 109023,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
     {
       "mode": "brawl ball",
-      "map": "spiraling out",
-      "brawler": "kenji",
-      "result": "win",
-      "trophy_change": 11,
-      "time": "2026-11-30T09:48:45+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "backyard bowl",
-      "brawler": "thunder frogs",
+      "map": "triple dribble",
+      "brawler": "willow",
       "result": "loss",
-      "trophy_change": -1,
-      "time": "2026-11-30T03:19:04+00:00"
+      "trophy_change": null,
+      "time": "2026-12-01T10:31:58+00:00"
     },
     {
       "mode": "brawl ball",
-      "map": "backyard bowl",
-      "brawler": "thunder frogs",
-      "result": "win",
-      "trophy_change": 20,
-      "time": "2026-11-30T03:17:37+00:00"
+      "map": "triple dribble",
+      "brawler": "willow",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-12-01T10:31:04+00:00"
     },
     {
       "mode": "brawl ball",
-      "map": "backyard bowl",
-      "brawler": "kenji",
+      "map": "triple dribble",
+      "brawler": "willow",
       "result": "win",
-      "trophy_change": 10,
-      "time": "2026-11-30T03:14:32+00:00"
+      "trophy_change": null,
+      "time": "2026-12-01T10:29:53+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "in the liminal",
+      "mode": "solo showdown",
+      "map": "gated community",
       "brawler": "thunder frogs",
-      "result": "win",
-      "trophy_change": 19,
-      "time": "2026-11-30T03:11:17+00:00"
+      "result": "#1",
+      "trophy_change": 15,
+      "time": "2026-12-01T10:22:22+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "gated community",
+      "brawler": "thunder frogs",
+      "result": "#1",
+      "trophy_change": 14,
+      "time": "2026-12-01T10:20:21+00:00"
     }
   ]
 }
