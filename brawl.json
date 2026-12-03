@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:24:38.995350+00:00",
+  "updated": "2026-12-03T03:00:31.331771+00:00",
   "name": "DuckyPower",
   "trophies": 109023,
   "highest_trophies": 109023,
@@ -7,44 +7,44 @@
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "brawl ball",
-      "map": "triple dribble",
-      "brawler": "willow",
+      "mode": "hot zone",
+      "map": "parallel plays",
+      "brawler": "hank",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-01T10:31:58+00:00"
+      "time": "2026-12-02T08:24:03+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "triple dribble",
-      "brawler": "willow",
+      "mode": "hot zone",
+      "map": "parallel plays",
+      "brawler": "hank",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-01T10:31:04+00:00"
+      "time": "2026-12-02T08:20:59+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "triple dribble",
-      "brawler": "willow",
+      "mode": "hot zone",
+      "map": "parallel plays",
+      "brawler": "hank",
       "result": "win",
       "trophy_change": null,
-      "time": "2026-12-01T10:29:53+00:00"
+      "time": "2026-12-02T08:18:19+00:00"
     },
     {
-      "mode": "solo showdown",
-      "map": "gated community",
-      "brawler": "thunder frogs",
-      "result": "#1",
-      "trophy_change": 15,
-      "time": "2026-12-01T10:22:22+00:00"
+      "mode": "gem grab",
+      "map": "hard rock mine",
+      "brawler": "rico",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-12-02T08:11:45+00:00"
     },
     {
-      "mode": "solo showdown",
-      "map": "gated community",
-      "brawler": "thunder frogs",
-      "result": "#1",
-      "trophy_change": 14,
-      "time": "2026-12-01T10:20:21+00:00"
+      "mode": "gem grab",
+      "map": "hard rock mine",
+      "brawler": "rico",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-12-02T08:09:06+00:00"
     }
   ]
 }
