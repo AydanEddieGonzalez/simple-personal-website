@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-04T15:16:50.324378+00:00",
+  "updated": "2026-12-04T22:41:37.115989+00:00",
   "name": "DuckyPower",
-  "trophies": 109075,
-  "highest_trophies": 109075,
+  "trophies": 109081,
+  "highest_trophies": 109083,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "starr nova",
+      "result": "loss",
+      "trophy_change": -2,
+      "time": "2026-12-04T19:32:31+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "starr nova",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-04T19:30:27+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "starr nova",
+      "result": "loss",
+      "trophy_change": -2,
+      "time": "2026-12-04T19:23:39+00:00"
+    },
     {
       "mode": "brawl ball",
       "map": "pinhole punt",
@@ -21,30 +45,6 @@
       "result": "win",
       "trophy_change": 11,
       "time": "2026-12-04T04:56:07+00:00"
-    },
-    {
-      "mode": "search and destroy",
-      "map": "jingle brawl the way",
-      "brawler": "starr nova",
-      "result": "win",
-      "trophy_change": 10,
-      "time": "2026-12-04T04:53:20+00:00"
-    },
-    {
-      "mode": "search and destroy",
-      "map": "jingle brawl the way",
-      "brawler": "starr nova",
-      "result": "loss",
-      "trophy_change": -2,
-      "time": "2026-12-04T04:49:25+00:00"
-    },
-    {
-      "mode": "search and destroy",
-      "map": "jingle brawl the way",
-      "brawler": "starr nova",
-      "result": "win",
-      "trophy_change": 10,
-      "time": "2026-12-04T04:46:42+00:00"
     }
   ]
 }
