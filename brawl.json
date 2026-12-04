@@ -1,11 +1,19 @@
 {
-  "updated": "2026-12-03T03:00:31.331771+00:00",
+  "updated": "2026-12-04T04:44:40.168272+00:00",
   "name": "DuckyPower",
-  "trophies": 109023,
-  "highest_trophies": 109023,
+  "trophies": 109034,
+  "highest_trophies": 109034,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "pinball dreams",
+      "brawler": "shelly",
+      "result": "win",
+      "trophy_change": 11,
+      "time": "2026-12-03T05:46:05+00:00"
+    },
     {
       "mode": "hot zone",
       "map": "parallel plays",
@@ -37,14 +45,6 @@
       "result": "loss",
       "trophy_change": null,
       "time": "2026-12-02T08:11:45+00:00"
-    },
-    {
-      "mode": "gem grab",
-      "map": "hard rock mine",
-      "brawler": "rico",
-      "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-02T08:09:06+00:00"
     }
   ]
 }
