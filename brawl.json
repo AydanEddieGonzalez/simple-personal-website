@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-04T04:44:40.168272+00:00",
+  "updated": "2026-12-04T15:16:50.324378+00:00",
   "name": "DuckyPower",
-  "trophies": 109034,
-  "highest_trophies": 109034,
+  "trophies": 109075,
+  "highest_trophies": 109075,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
     {
       "mode": "brawl ball",
-      "map": "pinball dreams",
-      "brawler": "shelly",
+      "map": "pinhole punt",
+      "brawler": "starr nova",
+      "result": "win",
+      "trophy_change": 12,
+      "time": "2026-12-04T04:58:59+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "pinhole punt",
+      "brawler": "starr nova",
       "result": "win",
       "trophy_change": 11,
-      "time": "2026-12-03T05:46:05+00:00"
+      "time": "2026-12-04T04:56:07+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "parallel plays",
-      "brawler": "hank",
-      "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-02T08:24:03+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "parallel plays",
-      "brawler": "hank",
-      "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-02T08:20:59+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "parallel plays",
-      "brawler": "hank",
+      "mode": "search and destroy",
+      "map": "jingle brawl the way",
+      "brawler": "starr nova",
       "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-02T08:18:19+00:00"
+      "trophy_change": 10,
+      "time": "2026-12-04T04:53:20+00:00"
     },
     {
-      "mode": "gem grab",
-      "map": "hard rock mine",
-      "brawler": "rico",
+      "mode": "search and destroy",
+      "map": "jingle brawl the way",
+      "brawler": "starr nova",
       "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-02T08:11:45+00:00"
+      "trophy_change": -2,
+      "time": "2026-12-04T04:49:25+00:00"
+    },
+    {
+      "mode": "search and destroy",
+      "map": "jingle brawl the way",
+      "brawler": "starr nova",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-04T04:46:42+00:00"
     }
   ]
 }
