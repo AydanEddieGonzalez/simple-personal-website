@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-05T08:19:23.249286+00:00",
+  "updated": "2026-12-07T08:51:36.007612+00:00",
   "name": "DuckyPower",
-  "trophies": 109081,
-  "highest_trophies": 109083,
+  "trophies": 109089,
+  "highest_trophies": 109091,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "passing through",
+      "brawler": "starr nova",
+      "result": "loss",
+      "trophy_change": -2,
+      "time": "2026-12-07T01:11:59+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "passing through",
+      "brawler": "starr nova",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-07T01:09:33+00:00"
+    },
     {
       "mode": "brawl ball",
       "map": "bustling business",
@@ -29,22 +45,6 @@
       "result": "win",
       "trophy_change": 10,
       "time": "2026-12-04T19:30:27+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "bustling business",
-      "brawler": "starr nova",
-      "result": "loss",
-      "trophy_change": -2,
-      "time": "2026-12-04T19:23:39+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
-      "brawler": "starr nova",
-      "result": "win",
-      "trophy_change": 12,
-      "time": "2026-12-04T04:58:59+00:00"
     }
   ]
 }
