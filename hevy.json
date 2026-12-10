@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-07T18:58:35.857729-08:00",
-  "workout_count": 205,
-  "this_week": 0,
-  "streak_weeks": 18,
+  "updated": "2026-12-09T20:09:01.560011-08:00",
+  "workout_count": 206,
+  "this_week": 1,
+  "streak_weeks": 19,
   "recent": [
+    {
+      "title": "Pull",
+      "exercises": 6,
+      "minutes": 44,
+      "date": "2026-12-10T02:08:50+00:00"
+    },
     {
       "title": "Push",
       "exercises": 6,
@@ -15,12 +21,6 @@
       "exercises": 6,
       "minutes": 83,
       "date": "2026-11-24T01:04:59+00:00"
-    },
-    {
-      "title": "Pull",
-      "exercises": 7,
-      "minutes": 66,
-      "date": "2026-11-22T23:19:51+00:00"
     }
   ]
 }
