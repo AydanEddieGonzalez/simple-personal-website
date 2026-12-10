@@ -30,8 +30,8 @@
 
   <section class="container media">
     <figure>
-      <div class="frame wide"><img src="images/cofair-home.jpg" alt="cofair homepage: make informed data center decisions with cofair"></div>
-      <figcaption>cofair: climate offsets for ai responsibility</figcaption>
+      <div class="frame wide"><img src="images/cofair-symposium.jpg" alt="the cofair team and our mentor standing next to our poster at the data discovery symposium"></div>
+      <figcaption>the team and our mentor at the data discovery symposium, dec 9.</figcaption>
     </figure>
   </section>
 
@@ -82,23 +82,75 @@
     </div>
   </section>
 
-  <!-- ===== the simulation ===== -->
+  <!-- ===== how it fits together ===== -->
   <section class="section off">
     <div class="container">
-      <p class="label">testing the rules</p>
-      <h2>simulating a month of donors</h2>
-      <div class="mission">
-        <div>
-          <p class="mission-text">i simulated a month of steady, bursty, and ramping-up donors, 500 times each, with 10%, 20%, and 30% buffers.</p>
-          <ul class="checklist" style="margin-top: 24px;">
-            <li><b>steady donors:</b> no overruns either way. pacing not needed.</li>
-            <li><b>ramp-up donors:</b> no pacing overruns a lot. linear or backloaded gets it to 0%.</li>
-            <li><b>bursty donors:</b> backloaded wins: $26.44 a cycle at ~5% overruns, vs $24.30 linear and $20.74 none.</li>
-          </ul>
+      <p class="label">the full platform</p>
+      <h2>how it all fits together</h2>
+      <p class="mission-text section-intro">three parts, one flow. nonprofits get verified on the left, donors get forecasted on the right, and every request gets routed to a donor with credit left that day.</p>
+      <div class="chart-stack">
+        <figure>
+          <div class="frame plot"><img src="images/cofair-workflow.jpg" alt="workflow diagram: nonprofit sign up, verify, assess, review; donor key, heartbeat, forecast, daily unlock; then request, route, check budget, call and log"></div>
+          <figcaption>green is the nonprofit side, yellow is the donor side (my part), and blue is what happens to each request.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== results ===== -->
+  <section class="section warm">
+    <div class="container">
+      <p class="label">results</p>
+      <h2>simulation numbers</h2>
+
+      <div class="chart-block">
+        <h3>the heartbeat, by donor type</h3>
+        <div class="tabs" data-tabs="heartbeat">
+          <button class="chip tab" data-src="images/cofair-heartbeat-lab.png" data-alt="heartbeat chart for a research lab donor on a monthly invoice" data-cap="a research lab on a monthly invoice with a $120 cap. cofair waits until the first billing reset, then unlocks a little more each day.">research lab | invoice</button>
+          <button class="chip tab active" data-src="images/cofair-heartbeat-prepaid.png" data-alt="heartbeat chart for a startup donor on a prepaid balance" data-cap="a startup on a prepaid balance (the one from the poster). it never resets, so cofair takes a lot early, backs off as the balance runs down, and stops once the donor is at capacity.">startup | prepaid</button>
+          <button class="chip tab" data-src="images/cofair-heartbeat-credits.png" data-alt="heartbeat chart for an enterprise donor on monthly credits" data-cap="an enterprise on monthly credits with a $3,126 cap. cofair pauses after its big spending spike, then unlocks more and more as the reset gets closer, and starts over after each reset.">enterprise | credits</button>
         </div>
         <figure>
-          <div class="frame contain chart"><img src="images/cofair-tradeoff.png" alt="chart of average dollars cofair used per cycle vs overrun rate for three pacing strategies with a bursty donor"></div>
-          <figcaption>bursty donors. each line is a pacing strategy, each dot a buffer size. up and left = more money, fewer overruns.</figcaption>
+          <div class="frame plot"><img data-tab-img src="images/cofair-heartbeat-prepaid.png" alt="heartbeat chart for a startup donor on a prepaid balance"></div>
+          <figcaption><b>top:</b> the donor's own daily ai spend. <b>bottom:</b> what cofair can use that day. shaded days = at capacity, cofair takes nothing. <span data-tab-cap>a startup on a prepaid balance (the one from the poster). it never resets, so cofair takes a lot early, backs off as the balance runs down, and stops once the donor is at capacity.</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="chart-block">
+        <h3>pacing vs safety buffer, by billing type</h3>
+        <div class="chart-pair">
+          <figure>
+            <div class="frame plot"><img src="images/cofair-pacing-invoice.png" alt="pacing vs buffer chart for donors billed by invoice"></div>
+            <figcaption>invoice donors.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame plot"><img src="images/cofair-pacing-credits.png" alt="pacing vs buffer chart for donors on prepaid credits"></div>
+            <figcaption>credits donors.</figcaption>
+          </figure>
+        </div>
+        <p class="chart-note">each line is a pacing style and each dot is a safety buffer. up and left = more credit used, fewer overruns. backloaded pacing with a 10% buffer keeps overruns under 1%.</p>
+      </div>
+
+      <div class="chart-block">
+        <h3>forecasting donor spend, by billing type</h3>
+        <div class="chart-pair">
+          <figure>
+            <div class="frame plot"><img src="images/cofair-forecast-invoice.png" alt="forecast comparison for donors billed by invoice"></div>
+            <figcaption>invoice donors.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame plot"><img src="images/cofair-forecast-credits.png" alt="forecast comparison for donors on prepaid credits"></div>
+            <figcaption>credits donors.</figcaption>
+          </figure>
+        </div>
+        <p class="chart-note">each dot is a way to predict a donor's spending. up and left is better. learning each donor's weekday pattern plus a small cushion cut overruns 43%.</p>
+      </div>
+
+      <div class="chart-block">
+        <h3>routing</h3>
+        <figure>
+          <div class="frame plot"><img src="images/cofair-routing.png" alt="bar chart of requests routed per donor on day 15 with a line showing each donor's reliability"></div>
+          <figcaption>day 15: the router sent the most requests (blue bars) to the most reliable donors (orange line) that still had credit.</figcaption>
         </figure>
       </div>
     </div>
@@ -109,25 +161,37 @@
       <div>
         <h2>what i did</h2>
         <ul>
-          <li>designed the token exchange linking nonprofits to donor organizations.</li>
-          <li>mapped the exchange workflow (donor matching, api calls, usage transactions) in system diagrams.</li>
+          <li>built the token allocation side: it tracks each donor's daily ai spend (their "heartbeat") and only unlocks credit they won't use that day.</li>
+          <li>built a forecast that learns each donor's weekday pattern and adds a small safety cushion.</li>
+          <li>built the pacing sim and buffer sweep with numpy and pandas to pick how fast credit unlocks each month.</li>
+          <li>wrote the donor rules, a key validator for four ai providers, and 25 unit tests.</li>
+          <li>helped design the full exchange: nonprofit verification, model routing, and token allocation in one flow.</li>
           <li>evaluated api-key handling, encryption, authentication, and session persistence to keep it secure.</li>
-          <li>built the forecast engine: donor rules, what's left to spend, and whether a task fits.</li>
-          <li>wrote a key validator for four ai providers.</li>
-          <li>built the pacing sim and buffer sweep with numpy and pandas.</li>
-          <li>wrote 25 unit tests.</li>
-          <li>set up a local db and squashed a usage-loading bug in the old codebase.</li>
         </ul>
       </div>
       <div>
         <h2>what happened</h2>
         <ul>
-          <li>backloaded pacing wins for bursty donors. steady ones don't need it.</li>
-          <li>poster at the data discovery symposium on dec 9.</li>
+          <li>presented our poster at the data discovery symposium on dec 9.</li>
+          <li>donors went over budget in under 1% of months.</li>
+          <li>the weekday-pattern forecast plus a small cushion cut overruns by 43%.</li>
+          <li>backloaded pacing with a 10% buffer kept overruns under 1%.</li>
+          <li>the router sent the most requests to the most reliable donors that still had credit.</li>
           <li>made it into cofair's 2027 cohort.</li>
-          <li>next: smarter forecasts, dollars to tokens, and spreading usage fairly across donors.</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== final poster ===== -->
+  <section class="section">
+    <div class="container">
+      <p class="label">the final poster</p>
+      <h2>what we presented</h2>
+      <figure>
+        <a href="images/cofair-poster.pdf" target="_blank" rel="noopener" class="frame wide"><img src="images/cofair-poster.jpg" alt="our cofair research poster: routing donated ai capacity through a token exchange platform"></a>
+        <figcaption>click it for the full pdf.</figcaption>
+      </figure>
     </div>
   </section>
 

@@ -5,3 +5,6 @@
 # original rank animations are huge, the site uses the small webp versions in images/ranks
 videos/brawl-stars-ranked-icons/
 videos/_*.png
+
+# leftovers that aren't used on the site, safe to delete
+_unused/

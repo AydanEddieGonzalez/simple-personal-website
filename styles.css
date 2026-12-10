@@ -300,6 +300,20 @@ figure { display: flex; flex-direction: column; gap: 10px; }
 .frame.contain { background: #fff; }
 .frame.wide { aspect-ratio: auto; background: none; border: 1px solid var(--sage); }
 .frame.wide img { height: auto; }
+.chart-block { display: flex; flex-direction: column; gap: 18px; max-width: 1040px; margin-bottom: 64px; }
+.chart-block:last-child { margin-bottom: 0; }
+.chart-block h3 { font-size: 26px; color: var(--dark); }
+.chart-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.chart-note { font-size: 15px; color: var(--header); line-height: 1.55; }
+.tabs { display: flex; flex-wrap: wrap; gap: 10px; }
+.tab { font-family: inherit; border: 2px solid transparent; cursor: pointer; background: var(--off); transition: background 0.2s; }
+.tab:hover { background: var(--mint); }
+.tab.active { background: var(--dark); color: var(--off); }
+.chart-stack { display: flex; flex-direction: column; gap: 56px; max-width: 1040px; }
+.frame.plot { aspect-ratio: auto; background: #fff; border: 1px solid var(--sage); }
+.frame.plot img { height: auto; padding: 12px; }
+a.frame { display: block; transition: transform 0.2s; }
+a.frame:hover { transform: translateY(-3px); }
 .frame.chart { aspect-ratio: 7 / 5; }
 .frame.chart img { padding: 8px; }
 .checklist li b { font-weight: 700; }
@@ -386,6 +400,7 @@ figcaption { font-size: 15px; color: var(--header); }
   .also { grid-template-columns: 1fr; }
   .cards, .about-cols, .halves, .writeup .container, .media-row, .mission { grid-template-columns: 1fr; }
   .steps, .flow { grid-template-columns: 1fr 1fr; }
+  .chart-pair { grid-template-columns: 1fr; }
   .steps.three, .steps.two { grid-template-columns: 1fr; }
   .about-cols { gap: 40px; }
   .about-photo { max-width: 360px; }

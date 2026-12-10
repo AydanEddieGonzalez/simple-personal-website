@@ -90,3 +90,19 @@ if (battleBox) {
       battleBox.innerHTML = '<div class="workout"><div><b>stats load once the site is online</b><span>see the readme</span></div></div>';
     });
 }
+
+// pill tabs that swap a chart (used on the cofair page)
+document.querySelectorAll("[data-tabs]").forEach((tabs) => {
+  const block = tabs.parentElement;
+  const img = block.querySelector("[data-tab-img]");
+  const cap = block.querySelector("[data-tab-cap]");
+  tabs.querySelectorAll(".tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      tabs.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      img.src = btn.dataset.src;
+      img.alt = btn.dataset.alt;
+      cap.textContent = btn.dataset.cap;
+    });
+  });
+});
