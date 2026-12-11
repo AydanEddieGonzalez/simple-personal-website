@@ -1,11 +1,19 @@
 {
-  "updated": "2026-12-09T11:54:43.763845+00:00",
+  "updated": "2026-12-11T11:06:15.252643+00:00",
   "name": "DuckyPower",
-  "trophies": 109110,
-  "highest_trophies": 109110,
+  "trophies": 109122,
+  "highest_trophies": 109122,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "pump it up",
+      "brawler": "starr nova",
+      "result": "win",
+      "trophy_change": 12,
+      "time": "2026-12-11T01:13:36+00:00"
+    },
     {
       "mode": "brawl ball",
       "map": "sunny soccer",
@@ -37,14 +45,6 @@
       "result": "win",
       "trophy_change": 10,
       "time": "2026-12-07T01:09:33+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "bustling business",
-      "brawler": "starr nova",
-      "result": "draw",
-      "trophy_change": null,
-      "time": "2026-12-05T07:04:06+00:00"
     }
   ]
 }
