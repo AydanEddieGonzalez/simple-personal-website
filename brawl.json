@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-11T11:06:15.252643+00:00",
+  "updated": "2026-12-13T13:47:17.234398+00:00",
   "name": "DuckyPower",
-  "trophies": 109122,
-  "highest_trophies": 109122,
+  "trophies": 109248,
+  "highest_trophies": 109248,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "brawl ball",
-      "map": "pump it up",
-      "brawler": "starr nova",
+      "mode": "knockout2v2",
+      "map": "blocky blockade",
+      "brawler": "rey",
       "result": "win",
-      "trophy_change": 12,
-      "time": "2026-12-11T01:13:36+00:00"
+      "trophy_change": 18,
+      "time": "2026-12-13T08:36:44+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "sunny soccer",
-      "brawler": "starr nova",
+      "mode": "knockout2v2",
+      "map": "blocky blockade",
+      "brawler": "rey",
       "result": "win",
-      "trophy_change": 11,
-      "time": "2026-12-09T01:32:09+00:00"
+      "trophy_change": 17,
+      "time": "2026-12-13T08:35:45+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "sunny soccer",
-      "brawler": "starr nova",
+      "mode": "knockout2v2",
+      "map": "blocky blockade",
+      "brawler": "rey",
       "result": "win",
-      "trophy_change": 10,
-      "time": "2026-12-09T01:30:27+00:00"
+      "trophy_change": 16,
+      "time": "2026-12-13T08:34:28+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "passing through",
-      "brawler": "starr nova",
-      "result": "loss",
-      "trophy_change": -2,
-      "time": "2026-12-07T01:11:59+00:00"
+      "mode": "knockout2v2",
+      "map": "blocky blockade",
+      "brawler": "rey",
+      "result": "win",
+      "trophy_change": 15,
+      "time": "2026-12-13T08:33:14+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "passing through",
-      "brawler": "starr nova",
+      "mode": "knockout2v2",
+      "map": "blocky blockade",
+      "brawler": "rey",
       "result": "win",
-      "trophy_change": 10,
-      "time": "2026-12-07T01:09:33+00:00"
+      "trophy_change": 14,
+      "time": "2026-12-13T08:31:59+00:00"
     }
   ]
 }
