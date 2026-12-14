@@ -106,3 +106,24 @@ document.querySelectorAll("[data-tabs]").forEach((tabs) => {
     });
   });
 });
+
+// click a chart to see it full screen
+const zoomables = document.querySelectorAll(".frame.plot img");
+if (zoomables.length) {
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.innerHTML = '<button class="lightbox-close" aria-label="close">&times;</button><img alt="">';
+  document.body.appendChild(box);
+  const big = box.querySelector("img");
+  const close = () => box.classList.remove("open");
+  zoomables.forEach((img) => {
+    img.classList.add("zoomable");
+    img.addEventListener("click", () => {
+      big.src = img.src;
+      big.alt = img.alt;
+      box.classList.add("open");
+    });
+  });
+  box.addEventListener("click", close);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+}

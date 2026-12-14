@@ -423,3 +423,11 @@ figcaption { font-size: 15px; color: var(--header); }
   .stats { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
   .stat { padding: 12px; }
 }
+
+/* click to zoom on charts */
+.zoomable { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(31, 31, 31, 0.85); opacity: 0; pointer-events: none; transition: opacity 0.2s; cursor: zoom-out; }
+.lightbox.open { opacity: 1; pointer-events: auto; }
+.lightbox img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; border-radius: 12px; background: #fff; padding: 12px; }
+.lightbox-close { position: absolute; top: 16px; right: 20px; background: none; border: 0; color: var(--off); font: inherit; font-size: 28px; line-height: 1; cursor: pointer; }
+@media (max-width: 560px) { .lightbox { padding: 10px; } .lightbox img { padding: 6px; border-radius: 8px; } }
