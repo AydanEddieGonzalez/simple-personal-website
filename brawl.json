@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-15T02:32:11.051787+00:00",
+  "updated": "2026-12-17T10:25:21.382819+00:00",
   "name": "DuckyPower",
-  "trophies": 109280,
-  "highest_trophies": 109280,
-  "rank": "legendary i",
+  "trophies": 109359,
+  "highest_trophies": 109360,
+  "rank": null,
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "hot zone2v2",
-      "map": "mirror point",
-      "brawler": "thunder frogs",
-      "result": "win",
-      "trophy_change": 13,
-      "time": "2026-12-14T06:10:35+00:00"
+      "mode": "knockout2v2",
+      "map": "blocky blockade",
+      "brawler": "rey",
+      "result": "loss",
+      "trophy_change": -1,
+      "time": "2026-12-17T06:23:46+00:00"
     },
     {
       "mode": "knockout2v2",
       "map": "blocky blockade",
       "brawler": "rey",
       "result": "win",
-      "trophy_change": 19,
-      "time": "2026-12-14T06:07:07+00:00"
+      "trophy_change": 20,
+      "time": "2026-12-17T06:21:53+00:00"
     },
     {
       "mode": "knockout2v2",
       "map": "blocky blockade",
       "brawler": "rey",
       "result": "win",
-      "trophy_change": 18,
-      "time": "2026-12-13T08:36:44+00:00"
+      "trophy_change": 20,
+      "time": "2026-12-17T06:20:56+00:00"
     },
     {
       "mode": "knockout2v2",
       "map": "blocky blockade",
       "brawler": "rey",
       "result": "win",
-      "trophy_change": 17,
-      "time": "2026-12-13T08:35:45+00:00"
+      "trophy_change": 20,
+      "time": "2026-12-17T06:19:59+00:00"
     },
     {
       "mode": "knockout2v2",
       "map": "blocky blockade",
       "brawler": "rey",
       "result": "win",
-      "trophy_change": 16,
-      "time": "2026-12-13T08:34:28+00:00"
+      "trophy_change": 20,
+      "time": "2026-12-17T06:19:06+00:00"
     }
   ]
 }
