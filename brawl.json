@@ -1,11 +1,19 @@
 {
-  "updated": "2026-12-18T05:49:22.083864+00:00",
+  "updated": "2026-12-18T13:15:40.735491+00:00",
   "name": "DuckyPower",
   "trophies": 109362,
   "highest_trophies": 109371,
   "rank": "mythic ii",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "hot zone",
+      "map": "sunken harbor",
+      "brawler": "kenji",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-12-18T05:56:14+00:00"
+    },
     {
       "mode": "hot zone",
       "map": "sunken harbor",
@@ -37,14 +45,6 @@
       "result": "win",
       "trophy_change": 20,
       "time": "2026-12-17T06:21:53+00:00"
-    },
-    {
-      "mode": "knockout2v2",
-      "map": "blocky blockade",
-      "brawler": "rey",
-      "result": "win",
-      "trophy_change": 20,
-      "time": "2026-12-17T06:20:56+00:00"
     }
   ]
 }
