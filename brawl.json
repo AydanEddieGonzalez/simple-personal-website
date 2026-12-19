@@ -1,11 +1,43 @@
 {
-  "updated": "2026-12-18T13:15:40.735491+00:00",
+  "updated": "2026-12-19T09:35:29.222842+00:00",
   "name": "DuckyPower",
-  "trophies": 109362,
+  "trophies": 109364,
   "highest_trophies": 109371,
   "rank": "mythic ii",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "kenji",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-19T05:03:26+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "kenji",
+      "result": "loss",
+      "trophy_change": -9,
+      "time": "2026-12-19T05:01:26+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "kenji",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-19T05:00:27+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "bustling business",
+      "brawler": "kenji",
+      "result": "loss",
+      "trophy_change": -9,
+      "time": "2026-12-19T04:51:54+00:00"
+    },
     {
       "mode": "hot zone",
       "map": "sunken harbor",
@@ -13,38 +45,6 @@
       "result": "loss",
       "trophy_change": null,
       "time": "2026-12-18T05:56:14+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "sunken harbor",
-      "brawler": "kenji",
-      "result": "loss",
-      "trophy_change": -9,
-      "time": "2026-12-18T05:43:16+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "sunken harbor",
-      "brawler": "kenji",
-      "result": "win",
-      "trophy_change": 12,
-      "time": "2026-12-18T05:41:23+00:00"
-    },
-    {
-      "mode": "knockout2v2",
-      "map": "blocky blockade",
-      "brawler": "rey",
-      "result": "loss",
-      "trophy_change": -1,
-      "time": "2026-12-17T06:23:46+00:00"
-    },
-    {
-      "mode": "knockout2v2",
-      "map": "blocky blockade",
-      "brawler": "rey",
-      "result": "win",
-      "trophy_change": 20,
-      "time": "2026-12-17T06:21:53+00:00"
     }
   ]
 }
