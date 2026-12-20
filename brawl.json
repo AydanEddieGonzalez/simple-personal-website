@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-20T05:32:51.415465+00:00",
+  "updated": "2026-12-20T12:46:59.502604+00:00",
   "name": "DuckyPower",
-  "trophies": 109402,
-  "highest_trophies": 109402,
-  "rank": "mythic i",
+  "trophies": 109443,
+  "highest_trophies": 109443,
+  "rank": "mythic iii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "knockout",
-      "map": "pincer movement",
-      "brawler": "kenji",
+      "mode": "bounty",
+      "map": "hideout",
+      "brawler": "nani",
       "result": "win",
-      "trophy_change": 16,
-      "time": "2026-12-20T03:21:23+00:00"
+      "trophy_change": null,
+      "time": "2026-12-20T09:18:23+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "kenji",
-      "result": "win",
-      "trophy_change": 15,
-      "time": "2026-12-20T03:17:08+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "kenji",
-      "result": "loss",
-      "trophy_change": -9,
-      "time": "2026-12-20T03:14:56+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "kenji",
-      "result": "win",
-      "trophy_change": 16,
-      "time": "2026-12-20T03:12:15+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "center stage",
-      "brawler": "gale",
+      "mode": "bounty",
+      "map": "hideout",
+      "brawler": "nani",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-19T22:51:18+00:00"
+      "time": "2026-12-20T09:16:05+00:00"
+    },
+    {
+      "mode": "bounty",
+      "map": "hideout",
+      "brawler": "nani",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-20T09:13:48+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "dueling beetles",
+      "brawler": "gray",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-20T09:09:53+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "dueling beetles",
+      "brawler": "gray",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-20T09:07:53+00:00"
     }
   ]
 }
