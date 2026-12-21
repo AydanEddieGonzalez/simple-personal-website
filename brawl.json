@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-20T12:46:59.502604+00:00",
+  "updated": "2026-12-21T11:06:08.606987+00:00",
   "name": "DuckyPower",
-  "trophies": 109443,
-  "highest_trophies": 109443,
+  "trophies": 109535,
+  "highest_trophies": 109544,
   "rank": "mythic iii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "bounty",
-      "map": "hideout",
-      "brawler": "nani",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-20T09:18:23+00:00"
-    },
-    {
-      "mode": "bounty",
-      "map": "hideout",
-      "brawler": "nani",
+      "mode": "hot zone",
+      "map": "open business",
+      "brawler": "poco",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-20T09:16:05+00:00"
-    },
-    {
-      "mode": "bounty",
-      "map": "hideout",
-      "brawler": "nani",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-20T09:13:48+00:00"
+      "time": "2026-12-21T06:22:24+00:00"
     },
     {
       "mode": "hot zone",
-      "map": "dueling beetles",
-      "brawler": "gray",
-      "result": "win",
+      "map": "open business",
+      "brawler": "poco",
+      "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-20T09:09:53+00:00"
+      "time": "2026-12-21T06:20:43+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "dueling beetles",
-      "brawler": "gray",
+      "mode": "knockout",
+      "map": "new horizons",
+      "brawler": "mr. p",
       "result": "win",
       "trophy_change": null,
-      "time": "2026-12-20T09:07:53+00:00"
+      "time": "2026-12-21T06:14:26+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "new horizons",
+      "brawler": "mr. p",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-21T06:12:26+00:00"
+    },
+    {
+      "mode": "gem grab",
+      "map": "double swoosh",
+      "brawler": "squeak",
+      "result": "loss",
+      "trophy_change": null,
+      "time": "2026-12-21T06:08:43+00:00"
     }
   ]
 }
