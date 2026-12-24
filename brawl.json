@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-23T01:39:42.966537+00:00",
+  "updated": "2026-12-24T01:45:52.015682+00:00",
   "name": "DuckyPower",
-  "trophies": 109638,
-  "highest_trophies": 109641,
+  "trophies": 109622,
+  "highest_trophies": 109643,
   "rank": "mythic iii",
   "peak_rank": "masters i",
   "battles": [
     {
       "mode": "brawl ball",
-      "map": "sunny soccer",
-      "brawler": "starr nova",
+      "map": "front tackle",
+      "brawler": "nori",
       "result": "loss",
-      "trophy_change": -3,
-      "time": "2026-12-22T21:01:23+00:00"
+      "trophy_change": -7,
+      "time": "2026-12-24T01:20:22+00:00"
     },
     {
-      "mode": "tag team",
-      "map": "search and destroy",
-      "brawler": "starr nova",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-22T17:27:02+00:00"
-    },
-    {
-      "mode": "tag team",
-      "map": "search and destroy",
-      "brawler": "starr nova",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-22T17:18:36+00:00"
-    },
-    {
-      "mode": "tag team",
-      "map": "search and destroy",
-      "brawler": "starr nova",
+      "mode": "brawl ball",
+      "map": "front tackle",
+      "brawler": "kenji",
       "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-22T17:13:52+00:00"
+      "trophy_change": -9,
+      "time": "2026-12-24T01:17:19+00:00"
     },
     {
-      "mode": "solo showdown",
-      "map": "crossing the coast",
-      "brawler": "starr nova",
-      "result": "#2",
-      "trophy_change": 17,
-      "time": "2026-12-22T09:50:37+00:00"
+      "mode": "hot zone",
+      "map": "in the liminal",
+      "brawler": "berry",
+      "result": "loss",
+      "trophy_change": -5,
+      "time": "2026-12-24T01:14:55+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "in the liminal",
+      "brawler": "berry",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-24T01:12:20+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "in the liminal",
+      "brawler": "berry",
+      "result": "loss",
+      "trophy_change": -5,
+      "time": "2026-12-23T22:01:07+00:00"
     }
   ]
 }
