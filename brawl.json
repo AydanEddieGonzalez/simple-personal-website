@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-24T19:09:52.891876+00:00",
+  "updated": "2026-12-25T01:40:52.383051+00:00",
   "name": "DuckyPower",
-  "trophies": 109626,
-  "highest_trophies": 109643,
+  "trophies": 109657,
+  "highest_trophies": 109660,
   "rank": "mythic iii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "hot zone",
-      "map": "in the liminal",
+      "mode": "tag team",
+      "map": "no surrender",
       "brawler": "thunder frogs",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-24T18:00:58+00:00"
+      "time": "2026-12-25T00:19:37+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "cavern churn",
+      "brawler": "thunder frogs",
+      "result": "#6",
+      "trophy_change": 2,
+      "time": "2026-12-25T00:17:44+00:00"
     },
     {
       "mode": "brawl ball",
       "map": "pump it up",
-      "brawler": "rey",
+      "brawler": "thunder frogs",
       "result": "win",
       "trophy_change": 10,
-      "time": "2026-12-24T17:56:57+00:00"
+      "time": "2026-12-25T00:15:05+00:00"
     },
     {
       "mode": "brawl ball",
       "map": "pump it up",
-      "brawler": "nori",
+      "brawler": "thunder frogs",
       "result": "loss",
-      "trophy_change": -7,
-      "time": "2026-12-24T17:53:32+00:00"
+      "trophy_change": -1,
+      "time": "2026-12-25T00:13:48+00:00"
     },
     {
       "mode": "brawl ball",
       "map": "pump it up",
-      "brawler": "nori",
-      "result": "loss",
-      "trophy_change": -7,
-      "time": "2026-12-24T17:51:06+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "pump it up",
-      "brawler": "nori",
+      "brawler": "thunder frogs",
       "result": "win",
-      "trophy_change": 11,
-      "time": "2026-12-24T17:47:15+00:00"
+      "trophy_change": 10,
+      "time": "2026-12-25T00:11:42+00:00"
     }
   ]
 }
