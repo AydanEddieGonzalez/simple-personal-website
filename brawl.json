@@ -1,11 +1,43 @@
 {
-  "updated": "2026-12-26T17:48:50.138429+00:00",
+  "updated": "2026-12-26T22:19:21.012970+00:00",
   "name": "DuckyPower",
-  "trophies": 109966,
-  "highest_trophies": 109966,
+  "trophies": 110027,
+  "highest_trophies": 110027,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "nani",
+      "result": "win",
+      "trophy_change": 11,
+      "time": "2026-12-26T18:03:40+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "nani",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-26T18:01:37+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "flaring phoenix",
+      "brawler": "vince",
+      "result": "win",
+      "trophy_change": 20,
+      "time": "2026-12-26T17:59:39+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "flaring phoenix",
+      "brawler": "vince",
+      "result": "win",
+      "trophy_change": 20,
+      "time": "2026-12-26T17:56:11+00:00"
+    },
     {
       "mode": "knockout",
       "map": "deep end",
@@ -13,38 +45,6 @@
       "result": "win",
       "trophy_change": 20,
       "time": "2026-12-26T17:41:26+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rockwall brawl",
-      "brawler": "vince",
-      "result": "#1",
-      "trophy_change": 23,
-      "time": "2026-12-26T08:22:31+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rockwall brawl",
-      "brawler": "vince",
-      "result": "#1",
-      "trophy_change": 23,
-      "time": "2026-12-26T08:19:49+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rockwall brawl",
-      "brawler": "vince",
-      "result": "#1",
-      "trophy_change": 22,
-      "time": "2026-12-26T08:17:38+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rockwall brawl",
-      "brawler": "vince",
-      "result": "#1",
-      "trophy_change": 21,
-      "time": "2026-12-26T08:15:47+00:00"
     }
   ]
 }
