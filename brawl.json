@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-25T10:59:29.352970+00:00",
+  "updated": "2026-12-26T01:34:30.093409+00:00",
   "name": "DuckyPower",
-  "trophies": 109657,
-  "highest_trophies": 109660,
+  "trophies": 109689,
+  "highest_trophies": 109705,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "brawl ball",
-      "map": "center stage",
-      "brawler": "gale",
+      "mode": "solo showdown",
+      "map": "rice field",
+      "brawler": "kit",
+      "result": "#10",
+      "trophy_change": -7,
+      "time": "2026-12-25T23:57:56+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "rice field",
+      "brawler": "kit",
+      "result": "#10",
+      "trophy_change": -7,
+      "time": "2026-12-25T23:55:26+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "rice field",
+      "brawler": "kit",
+      "result": "#9",
+      "trophy_change": -5,
+      "time": "2026-12-25T23:54:50+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "rice field",
+      "brawler": "kit",
+      "result": "#1",
+      "trophy_change": 13,
+      "time": "2026-12-25T23:54:48+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "double decker",
+      "brawler": "piper",
       "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-25T05:03:25+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "center stage",
-      "brawler": "gale",
-      "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-25T05:00:37+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "center stage",
-      "brawler": "gale",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-25T04:58:16+00:00"
-    },
-    {
-      "mode": "heist",
-      "map": "kaboom canyon",
-      "brawler": "brock",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-25T04:52:13+00:00"
-    },
-    {
-      "mode": "heist",
-      "map": "kaboom canyon",
-      "brawler": "brock",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-25T04:49:38+00:00"
+      "trophy_change": -5,
+      "time": "2026-12-25T23:51:21+00:00"
     }
   ]
 }
