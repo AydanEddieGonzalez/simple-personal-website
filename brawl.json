@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-26T01:34:30.093409+00:00",
+  "updated": "2026-12-26T10:31:28.766676+00:00",
   "name": "DuckyPower",
-  "trophies": 109689,
-  "highest_trophies": 109705,
+  "trophies": 109946,
+  "highest_trophies": 109946,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
     {
       "mode": "solo showdown",
-      "map": "rice field",
-      "brawler": "kit",
-      "result": "#10",
-      "trophy_change": -7,
-      "time": "2026-12-25T23:57:56+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rice field",
-      "brawler": "kit",
-      "result": "#10",
-      "trophy_change": -7,
-      "time": "2026-12-25T23:55:26+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rice field",
-      "brawler": "kit",
-      "result": "#9",
-      "trophy_change": -5,
-      "time": "2026-12-25T23:54:50+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rice field",
-      "brawler": "kit",
+      "map": "rockwall brawl",
+      "brawler": "vince",
       "result": "#1",
-      "trophy_change": 13,
-      "time": "2026-12-25T23:54:48+00:00"
+      "trophy_change": 23,
+      "time": "2026-12-26T08:22:31+00:00"
     },
     {
-      "mode": "knockout",
-      "map": "double decker",
-      "brawler": "piper",
-      "result": "loss",
-      "trophy_change": -5,
-      "time": "2026-12-25T23:51:21+00:00"
+      "mode": "solo showdown",
+      "map": "rockwall brawl",
+      "brawler": "vince",
+      "result": "#1",
+      "trophy_change": 23,
+      "time": "2026-12-26T08:19:49+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "rockwall brawl",
+      "brawler": "vince",
+      "result": "#1",
+      "trophy_change": 22,
+      "time": "2026-12-26T08:17:38+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "rockwall brawl",
+      "brawler": "vince",
+      "result": "#1",
+      "trophy_change": 21,
+      "time": "2026-12-26T08:15:47+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "rockwall brawl",
+      "brawler": "vince",
+      "result": "#1",
+      "trophy_change": 20,
+      "time": "2026-12-26T08:13:07+00:00"
     }
   ]
 }
