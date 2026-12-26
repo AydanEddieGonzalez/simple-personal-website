@@ -1,11 +1,19 @@
 {
-  "updated": "2026-12-26T10:31:28.766676+00:00",
+  "updated": "2026-12-26T17:48:50.138429+00:00",
   "name": "DuckyPower",
-  "trophies": 109946,
-  "highest_trophies": 109946,
+  "trophies": 109966,
+  "highest_trophies": 109966,
   "rank": "legendary i",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "knockout",
+      "map": "deep end",
+      "brawler": "vince",
+      "result": "win",
+      "trophy_change": 20,
+      "time": "2026-12-26T17:41:26+00:00"
+    },
     {
       "mode": "solo showdown",
       "map": "rockwall brawl",
@@ -37,14 +45,6 @@
       "result": "#1",
       "trophy_change": 21,
       "time": "2026-12-26T08:15:47+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "rockwall brawl",
-      "brawler": "vince",
-      "result": "#1",
-      "trophy_change": 20,
-      "time": "2026-12-26T08:13:07+00:00"
     }
   ]
 }
