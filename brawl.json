@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:23:19.848866+00:00",
+  "updated": "2026-12-27T13:52:00.516432+00:00",
   "name": "DuckyPower",
   "trophies": 110058,
   "highest_trophies": 110058,
@@ -7,44 +7,44 @@
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "bounty",
-      "map": "dry season",
-      "brawler": "squeak",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-27T06:22:25+00:00"
-    },
-    {
-      "mode": "gem grab",
-      "map": "gem fort",
-      "brawler": "otis",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-27T06:17:16+00:00"
-    },
-    {
-      "mode": "gem grab",
-      "map": "gem fort",
-      "brawler": "otis",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-27T06:15:31+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "ring of fire",
-      "brawler": "chester",
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "gene",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-27T06:08:41+00:00"
+      "time": "2026-12-27T06:56:13+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "ring of fire",
-      "brawler": "chester",
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "gene",
       "result": "loss",
       "trophy_change": null,
-      "time": "2026-12-27T06:06:18+00:00"
+      "time": "2026-12-27T06:53:53+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "belle's rock",
+      "brawler": "ziggy",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-27T06:47:22+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "belle's rock",
+      "brawler": "ziggy",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-27T06:45:41+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "flaring phoenix",
+      "brawler": "sprout",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-27T06:41:24+00:00"
     }
   ]
 }
