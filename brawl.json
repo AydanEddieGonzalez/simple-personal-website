@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-27T13:52:00.516432+00:00",
+  "updated": "2026-12-28T01:34:13.106873+00:00",
   "name": "DuckyPower",
-  "trophies": 110058,
-  "highest_trophies": 110058,
+  "trophies": 110078,
+  "highest_trophies": 110086,
   "rank": "legendary ii",
   "peak_rank": "masters i",
   "battles": [
     {
+      "mode": "search and destroy",
+      "map": "brawl clutch",
+      "brawler": "bibi",
+      "result": "win",
+      "trophy_change": null,
+      "time": "2026-12-28T01:33:07+00:00"
+    },
+    {
+      "mode": "solo showdown",
+      "map": "acid lakes",
+      "brawler": "mandy",
+      "result": "#7",
+      "trophy_change": -3,
+      "time": "2026-12-28T01:30:40+00:00"
+    },
+    {
       "mode": "knockout",
-      "map": "out in the open",
-      "brawler": "gene",
+      "map": "sound waves",
+      "brawler": "mandy",
       "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-27T06:56:13+00:00"
+      "trophy_change": -5,
+      "time": "2026-12-28T01:27:45+00:00"
     },
     {
       "mode": "knockout",
-      "map": "out in the open",
-      "brawler": "gene",
-      "result": "loss",
-      "trophy_change": null,
-      "time": "2026-12-27T06:53:53+00:00"
-    },
-    {
-      "mode": "knockout",
-      "map": "belle's rock",
-      "brawler": "ziggy",
+      "map": "sound waves",
+      "brawler": "mandy",
       "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-27T06:47:22+00:00"
+      "trophy_change": 12,
+      "time": "2026-12-28T01:24:32+00:00"
     },
     {
       "mode": "knockout",
-      "map": "belle's rock",
-      "brawler": "ziggy",
+      "map": "sound waves",
+      "brawler": "mandy",
       "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-27T06:45:41+00:00"
-    },
-    {
-      "mode": "knockout",
-      "map": "flaring phoenix",
-      "brawler": "sprout",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-27T06:41:24+00:00"
+      "trophy_change": 16,
+      "time": "2026-12-28T01:22:54+00:00"
     }
   ]
 }
