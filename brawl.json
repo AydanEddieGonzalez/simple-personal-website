@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-28T01:34:13.106873+00:00",
+  "updated": "2026-12-28T12:17:11.132132+00:00",
   "name": "DuckyPower",
-  "trophies": 110078,
-  "highest_trophies": 110086,
+  "trophies": 110080,
+  "highest_trophies": 110095,
   "rank": "legendary ii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "search and destroy",
-      "map": "brawl clutch",
-      "brawler": "bibi",
-      "result": "win",
-      "trophy_change": null,
-      "time": "2026-12-28T01:33:07+00:00"
-    },
-    {
-      "mode": "solo showdown",
-      "map": "acid lakes",
-      "brawler": "mandy",
-      "result": "#7",
-      "trophy_change": -3,
-      "time": "2026-12-28T01:30:40+00:00"
-    },
-    {
       "mode": "knockout",
-      "map": "sound waves",
+      "map": "dry run",
       "brawler": "mandy",
       "result": "loss",
       "trophy_change": -5,
-      "time": "2026-12-28T01:27:45+00:00"
+      "time": "2026-12-28T02:15:05+00:00"
     },
     {
-      "mode": "knockout",
-      "map": "sound waves",
+      "mode": "hot zone",
+      "map": "sectioned",
       "brawler": "mandy",
-      "result": "win",
-      "trophy_change": 12,
-      "time": "2026-12-28T01:24:32+00:00"
+      "result": "loss",
+      "trophy_change": -5,
+      "time": "2026-12-28T02:11:40+00:00"
     },
     {
-      "mode": "knockout",
-      "map": "sound waves",
+      "mode": "hot zone",
+      "map": "sectioned",
+      "brawler": "mandy",
+      "result": "loss",
+      "trophy_change": -5,
+      "time": "2026-12-28T02:08:55+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "sectioned",
       "brawler": "mandy",
       "result": "win",
-      "trophy_change": 16,
-      "time": "2026-12-28T01:22:54+00:00"
+      "trophy_change": 11,
+      "time": "2026-12-28T02:06:18+00:00"
+    },
+    {
+      "mode": "hot zone",
+      "map": "sectioned",
+      "brawler": "mandy",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-28T02:04:19+00:00"
     }
   ]
 }
