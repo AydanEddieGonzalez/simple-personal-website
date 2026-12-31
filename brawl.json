@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-30T23:55:53.957923+00:00",
+  "updated": "2026-12-31T07:09:08.243611+00:00",
   "name": "DuckyPower",
-  "trophies": 110550,
-  "highest_trophies": 110552,
+  "trophies": 110617,
+  "highest_trophies": 110617,
   "rank": "legendary ii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "knockout",
-      "map": "think ahead",
+      "mode": "brawl arena",
+      "map": "brawler's rift",
+      "brawler": "ruby",
+      "result": "win",
+      "trophy_change": 15,
+      "time": "2026-12-31T05:32:52+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "pinball dreams",
       "brawler": "ruby",
       "result": "loss",
       "trophy_change": -2,
-      "time": "2026-12-30T22:44:47+00:00"
+      "time": "2026-12-31T05:27:19+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "pinball dreams",
+      "brawler": "ruby",
+      "result": "win",
+      "trophy_change": 10,
+      "time": "2026-12-31T04:38:04+00:00"
     },
     {
       "mode": "knockout",
-      "map": "think ahead",
+      "map": "jungle top",
       "brawler": "ruby",
-      "result": "win",
-      "trophy_change": 20,
-      "time": "2026-12-30T22:43:30+00:00"
+      "result": "loss",
+      "trophy_change": -2,
+      "time": "2026-12-31T04:34:50+00:00"
     },
     {
       "mode": "knockout",
-      "map": "think ahead",
+      "map": "jungle top",
       "brawler": "ruby",
       "result": "win",
-      "trophy_change": 20,
-      "time": "2026-12-30T22:42:15+00:00"
-    },
-    {
-      "mode": "knockout",
-      "map": "think ahead",
-      "brawler": "ruby",
-      "result": "win",
-      "trophy_change": 20,
-      "time": "2026-12-30T22:40:53+00:00"
-    },
-    {
-      "mode": "knockout",
-      "map": "think ahead",
-      "brawler": "ruby",
-      "result": "win",
-      "trophy_change": 20,
-      "time": "2026-12-30T22:39:24+00:00"
+      "trophy_change": 10,
+      "time": "2026-12-31T04:31:33+00:00"
     }
   ]
 }
