@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-31T17:27:33.769151+00:00",
+  "updated": "2026-12-31T23:51:17.282680+00:00",
   "name": "DuckyPower",
-  "trophies": 110677,
-  "highest_trophies": 110677,
+  "trophies": 110704,
+  "highest_trophies": 110704,
   "rank": "legendary ii",
   "peak_rank": "masters i",
   "battles": [
+    {
+      "mode": "brawl ball",
+      "map": "pinhole punt",
+      "brawler": "ruby",
+      "result": "win",
+      "trophy_change": 14,
+      "time": "2026-12-31T23:50:48+00:00"
+    },
+    {
+      "mode": "brawl ball",
+      "map": "pinhole punt",
+      "brawler": "ruby",
+      "result": "win",
+      "trophy_change": 13,
+      "time": "2026-12-31T23:47:34+00:00"
+    },
     {
       "mode": "brawl ball",
       "map": "pinhole punt",
@@ -29,22 +45,6 @@
       "result": "win",
       "trophy_change": 10,
       "time": "2026-12-31T10:26:24+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
-      "brawler": "ruby",
-      "result": "loss",
-      "trophy_change": -2,
-      "time": "2026-12-31T10:22:45+00:00"
-    },
-    {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
-      "brawler": "ruby",
-      "result": "loss",
-      "trophy_change": -2,
-      "time": "2026-12-31T10:19:40+00:00"
     }
   ]
 }
