@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-31T23:51:17.282680+00:00",
+  "updated": "2027-01-01T07:31:22.186446+00:00",
   "name": "DuckyPower",
-  "trophies": 110704,
-  "highest_trophies": 110704,
+  "trophies": 111160,
+  "highest_trophies": 111161,
   "rank": "legendary ii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
-      "brawler": "ruby",
+      "mode": "hot zone",
+      "map": "framework",
+      "brawler": "cosmo",
       "result": "win",
-      "trophy_change": 14,
-      "time": "2026-12-31T23:50:48+00:00"
+      "trophy_change": null,
+      "time": "2027-01-01T05:46:21+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
-      "brawler": "ruby",
-      "result": "win",
-      "trophy_change": 13,
-      "time": "2026-12-31T23:47:34+00:00"
+      "mode": "hot zone",
+      "map": "framework",
+      "brawler": "cosmo",
+      "result": "loss",
+      "trophy_change": -1,
+      "time": "2027-01-01T03:10:12+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
+      "mode": "hot zone",
+      "map": "framework",
       "brawler": "ruby",
       "result": "win",
-      "trophy_change": 12,
-      "time": "2026-12-31T10:31:30+00:00"
+      "trophy_change": 20,
+      "time": "2027-01-01T03:08:09+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
+      "mode": "hot zone",
+      "map": "framework",
       "brawler": "ruby",
       "result": "win",
-      "trophy_change": 11,
-      "time": "2026-12-31T10:28:42+00:00"
+      "trophy_change": 19,
+      "time": "2027-01-01T03:05:28+00:00"
     },
     {
-      "mode": "brawl ball",
-      "map": "pinhole punt",
+      "mode": "hot zone",
+      "map": "framework",
       "brawler": "ruby",
       "result": "win",
-      "trophy_change": 10,
-      "time": "2026-12-31T10:26:24+00:00"
+      "trophy_change": 18,
+      "time": "2027-01-01T03:03:35+00:00"
     }
   ]
 }
