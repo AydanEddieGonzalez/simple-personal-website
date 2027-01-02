@@ -1,50 +1,50 @@
 {
-  "updated": "2027-01-01T17:39:46.275134+00:00",
+  "updated": "2027-01-02T06:58:26.972219+00:00",
   "name": "DuckyPower",
-  "trophies": 111251,
-  "highest_trophies": 111251,
+  "trophies": 111419,
+  "highest_trophies": 111419,
   "rank": "legendary ii",
   "peak_rank": "masters i",
   "battles": [
     {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "cosmo",
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "ruby",
+      "result": "win",
+      "trophy_change": 17,
+      "time": "2027-01-02T06:44:55+00:00"
+    },
+    {
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "ruby",
       "result": "win",
       "trophy_change": 16,
-      "time": "2027-01-01T11:47:43+00:00"
+      "time": "2027-01-02T06:43:23+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "cosmo",
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "ruby",
       "result": "win",
       "trophy_change": 15,
-      "time": "2027-01-01T11:45:25+00:00"
+      "time": "2027-01-02T06:41:40+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "cosmo",
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "ruby",
       "result": "win",
       "trophy_change": 14,
-      "time": "2027-01-01T11:43:29+00:00"
+      "time": "2027-01-02T06:39:58+00:00"
     },
     {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "cosmo",
+      "mode": "knockout",
+      "map": "out in the open",
+      "brawler": "ruby",
       "result": "win",
       "trophy_change": 13,
-      "time": "2027-01-01T11:41:06+00:00"
-    },
-    {
-      "mode": "hot zone",
-      "map": "framework",
-      "brawler": "cosmo",
-      "result": "win",
-      "trophy_change": 12,
-      "time": "2027-01-01T11:38:42+00:00"
+      "time": "2027-01-02T06:38:04+00:00"
     }
   ]
 }
